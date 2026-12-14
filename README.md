@@ -1,51 +1,46 @@
-The Nilgiri House — Luxury Boutique Resort & 360° Spatial Booking Platform
+The Nilgiri House — Boutique Resort & 360° Booking Platform
 
-A bespoke luxury hospitality web application designed for The Nilgiri House, a fourteen-suite heritage estate located on Doddabetta Road, Ooty, Tamil Nadu. Built with a focus on tactile UI/UX, interactive spatial exploration, and real-time reservation billing logic.
+A luxury hospitality web app designed for The Nilgiri House, a boutique heritage stay in Ooty, Tamil Nadu. Built with interactive spatial room previews, smooth touch physics, and real-time reservation pricing.
 Live Demo: [Your Live Vercel Link]
 Designed & Developed By: Swathilakshmi V (sviswanathanp123-dot)
 
-Key Features
+Core Highlights
 
-• Tactile Luxury UI/UX & Touch Physics:
-	• Unified Midnight Obsidian (#09090B) and Champagne Gold (#D4AF37) editorial design system.
-	• Global pointerdown golden water-ripple touch animations and spring button compression across mobile and desktop viewports.
-	• Interactive 3D perspective tilt cards (rotateX / rotateY) with dynamic specular gold glare reflections.
-• Interactive 360° Spatial Room Tour:
-	• Drag-to-orbit panoramic suite exploration with smooth touch momentum and zoom controls.
-	• Interactive architectural hotspot markers highlighting suite features (heated private plunge pools, Burma teak furnishings, and valley decks).
-• Real-Time Stay Rate & GST Invoice Engine (₹):
-	• Automatic night calculation synchronized between the quick-search bar and the live stay folio.
-	• Dynamic add-on experience selection (Coimbatore Airport Chauffeur Transfer, Nilgiri Eucalyptus Couple Spa, Private Bonfire & Candlelight Dinner).
-	• Automated 10% Extended Stay Privilege discount for reservations of 3 nights or longer, plus 12% GST calculation.
-• Instant VIP Digital Reservation Pass & WhatsApp Concierge:
-	• Generates a unique booking reference (NH-2026-XXXX) and a 3D tiltable digital gold VIP pass upon checkout.
-	• Pre-formatted wa.me deep-link integration to send complete guest itineraries directly to the estate concierge on WhatsApp.
+• Luxury Visuals & Touch Physics:
+	• Unified dark obsidian and champagne gold theme across all sections.
+	• Interactive golden touch ripples and 3D perspective tilt cards with dynamic reflections.
+• 360° Interactive Suite Tour:
+	• Drag-to-orbit room explorer with zoom controls and clickable info markers.
+• Live Stay Rate & GST Calculator (₹):
+	• Real-time night count, optional add-on experiences, automatic 10% discount for 3+ nights, and 12% GST calculation.
+• Digital VIP Pass & WhatsApp Concierge:
+	• Instant booking ID generation with a 3D tiltable gold pass and direct WhatsApp summary sharing.
 
 Tech Stack
 
-• Frontend Framework: React 18 + TypeScript (.tsx)
-• Build Tool: Vite
+• Frontend: React 18, TypeScript
 • Styling: Tailwind CSS
-• Icons & Typography: Lucide React, Editorial Serif & Geometric Sans-Serif
+• Build Tool: Vite
+• Icons: Lucide React
 
-Project Structure
+Folder Layout
 
 Show Code
 Download diagram SVG
 
-Running Locally
+Local Setup
 
-1. Clone the repository:bash
-git clone https://github.com/sviswanathanp123-dot/the-nilgiri-house.git
-cd the-nilgiri-house
+1. Clone the repo:bash
+git clone https://github.com/sviswanathanp123-dot/The-nilgiri-house.git
+cd The-nilgiri-house
 Use code with caution.
-2. Install dependencies:bash
-npm install
+2. Install packages:bash
+npm install --legacy-peer-deps
 Use code with caution.
-3. Start the development server:bash
+3. Start the dev server:bash
 npm run dev
 Use code with caution.
 
-Developer
+Author
 
 • Swathilakshmi V — https://github.com/sviswanathanp123-dot

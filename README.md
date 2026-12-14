@@ -1,7 +1,7 @@
 The Nilgiri House — Boutique Resort & 360° Booking Platform
 
 A luxury hospitality web app designed for The Nilgiri House, a boutique heritage stay in Ooty, Tamil Nadu. Built with interactive spatial room previews, smooth touch physics, and real-time reservation pricing.
-Live Demo: [Your Live Vercel Link]
+Live Demo: https://the-nilgiri-house.vercel.app
 Designed & Developed By: Swathilakshmi V (sviswanathanp123-dot)
 
 Core Highlights
